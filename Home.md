@@ -21,7 +21,7 @@ The [L4Re Runtime Environment](https://l4re.org/) provides a rich environment
 and the necessary infrastructure to develop applications on top of Fiasco.OC.
 
 To use the latest development version of Fiasco, you can download the
-open source release of [Fiasco.OC & L4Re](http://l4re.org/Download.html)
+open source release of [Fiasco.OC & L4Re](http://l4re.org/download.html)
 and replace the included Fiasco.OC with this version.
 Follow the [build instructions](http://l4re.org/build.html) and set the
 `MODULE_SEARCH_PATH` to point to the build of the development version of Fiasco.OC.
