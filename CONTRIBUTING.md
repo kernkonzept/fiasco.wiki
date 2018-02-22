@@ -57,7 +57,7 @@ patch X"** in the patch description.
 Check your patch for basic style violations. See our [coding style guide][2]
 for guidance.
 
-[2]: https://www.kernkonzept.com/community/styleguide
+[2]: https://github.com/kernkonzept/fiasco/tree/master/src/README.style
 
 ### Respond to review comments
 
