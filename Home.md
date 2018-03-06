@@ -9,6 +9,12 @@ For more information about the capabilities check out the
 [Features page](http://l4re.org/fiasco/features.html).
 
 
+# Community
+
+For questions and discussions or to keep up-to-date please subscribe to the
+[L4 hackers mailing list](https://os.inf.tu-dresden.de/mailman/listinfo/l4-hackers).
+
+
 # Contribute
 
 We welcome contributions to the microkernel. Please see our contributors guide
