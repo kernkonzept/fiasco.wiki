@@ -1,7 +1,7 @@
-# The Fiasco.OC Microkernel Wiki
+# The L4Re Microkernel Wiki
 
-Fiasco.OC is a 3rd generation microkernel. It can be used to construct
-secure, flexible systems. Fiasco is suitable for small, embedded applications
+The L4Re Microkernel is a 3rd generation microkernel. It can be used to construct
+secure, flexible systems. It is suitable for small, embedded applications
 and also scales well for big and complex systems. It can co-host real-time,
 time-sharing and virtualization applications.
 
@@ -21,13 +21,14 @@ We welcome contributions to the microkernel. Please see our contributors guide
 on [how to contribute](CONTRIBUTING).
 
 
-# L4Re Snapshot & Fiasco.OC development version
+# L4Re Snapshot version
 
 The [L4Re Runtime Environment](https://l4re.org/) provides a rich environment
-and the necessary infrastructure to develop applications on top of Fiasco.OC.
+and the necessary infrastructure to develop applications on top of L4Re.
 
-To use the latest development version of Fiasco, you can download the
-open source release of [Fiasco.OC & L4Re](http://l4re.org/download.html)
-and replace the included Fiasco.OC with this version.
+To use the latest development version of the L4Re Microkernel, you can download the
+open source release of [L4Re](http://l4re.org/download.html)
+and replace the included microkernel with this version.
 Follow the [build instructions](http://l4re.org/build.html) and set the
-`MODULE_SEARCH_PATH` to point to the build of the development version of Fiasco.OC.
+`MODULE_SEARCH_PATH` to point to the build of the development version of the
+microkernel.
