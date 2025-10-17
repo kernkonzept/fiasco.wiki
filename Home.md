@@ -15,6 +15,7 @@ For questions and discussions or to keep up-to-date, you can subscribe to the
 
 # Contribute
 
-We welcome contributions to the microkernel. Please see our contributors guide
-on [how to contribute](CONTRIBUTING).
+We welcome contributions to the L4Re Microkernel and to the L4Re project as
+a whole.
 
+Please refer to the [Contributing Page on l4re.org](https://l4re.org/contributing/).
